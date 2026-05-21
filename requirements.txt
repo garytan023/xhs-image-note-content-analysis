@@ -1,0 +1,10 @@
+pandas>=2.0
+openpyxl>=3.1
+requests>=2.31
+beautifulsoup4>=4.12
+jinja2>=3.1
+Pillow>=10.0
+playwright>=1.40
+# yt-dlp is required for video-note fallback; install via:
+#   pipx install yt-dlp     (recommended)
+#   brew install yt-dlp     (macOS Homebrew)
